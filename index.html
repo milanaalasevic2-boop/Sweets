@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Кондитерская</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Подключаем jQuery -->
+    <script src="https://code.jquery.com/jquery-3.6.4.min.js"></script>
+    <!-- Font Awesome для иконок -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <nav class="simple-menu">
+        <div class="menu-container">
+            <div class="logo">🍰 Кондитерская</div>
+            <ul class="menu-items">
+                <li><a href="#home">Главная</a></li>
+                <li><a href="#achievements">Достижения</a></li>
+                <li><a href="#technologies">Технологии</a></li> <!-- Добавлено! -->
+                <li><a href="#skills">Навыки</a></li>
+                <li><a href="#order">Заказать</a></li>
+                <li><a href="#reviews">Отзывы</a></li>
+            </ul>
+            <div class="menu-toggle" id="menuToggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <div class="text-block">
+                <h1>Привет! Я Милана — кондитер</h1>
+                <h2>Создаю нежные десерты и торты ручной работы</h2>
+                <p>Каждый мой торт — это любовь, вкус и эстетика. Я использую только натуральные ингредиенты и индивидуальный подход к каждому заказу.</p>
+                <a href="#order" class="cta-btn">Заказать десерт</a>
+            </div>
+
+            <div class="gallery-mini" id="gallery">
+                <img src="Белый.jpg" alt="Шоколадный торт">
+                <img src="Лимон.jpg" alt="Торт с ягодами">
+                <img src="Черника.jpg" alt="Десерт с клубникой">
+                <img src="ДР.jpg" alt="Муссовый торт">
+            </div>
+        </div>
+    </section>
+
+    <section class="achievements" id="achievements">
+        <div class="container">
+            <h2 class="section-title">Мои достижения</h2>
+            
+            <div class="achievements-grid">  
+                <div class="ach-card">
+                    <img src="Клиент.webp" alt="Достижение 1">
+                    <h3>100+ довольных клиентов</h3>
+                    <p>Каждый торт создаётся индивидуально и приносит радость на праздники.</p>
+                </div>
+                
+                <div class="ach-card">
+                    <img src="ТортМесяца.jpg" alt="Достижение 2">
+                    <h3>Лучший торт месяца</h3>
+                    <p>Участвовала в локальном конкурсе кондитеров и заняла первое место.</p>
+                </div>
+                
+                <div class="ach-card">
+                    <img src="Рецепт.jpg" alt="Достижение 3">
+                    <h3>Собственные рецепты</h3>
+                    <p>Разработала более 20 авторских начинок и муссов.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="technologies-section" id="technologies">
+        <div class="container">
+            <h2 class="section-title">Технологии, которыми я владею</h2>
+            
+            <div class="technologies-grid">
+                <!-- Карточка 1 -->
+                <div class="tech-card">
+                    <img src="Html.png" alt="HTML5" class="tech-icon">
+                    <h3>HTML5</h3>
+                    <p>Создаю семантическую структуру веб-страниц, умею работать с формами, таблицами и медиа.</p>
+                </div>
+
+                <!-- Карточка 2 -->
+                <div class="tech-card">
+                    <img src="CSS3.png" alt="CSS3" class="tech-icon">
+                    <h3>CSS3</h3>
+                    <p>Стильная верстка сайтов с Flexbox и Grid, анимации и адаптивные макеты под любые устройства.</p>
+                </div>
+
+                <!-- Карточка 3 -->
+                <div class="tech-card">
+                    <img src="java.png" alt="JavaScript" class="tech-icon">
+                    <h3>JavaScript</h3>
+                    <p>Динамические веб-страницы, работа с DOM, событиями и асинхронными запросами (AJAX/Fetch).</p>
+                </div>
+
+                <!-- Карточка 4 -->
+                <div class="tech-card">
+                    <img src="Питон.png" alt="Python" class="tech-icon">
+                    <h3>Python</h3>
+                    <p>Создание скриптов, веб-приложений и автоматизация процессов с использованием библиотек и фреймворков.</p>
+                </div>
+
+                <!-- Карточка 5 -->
+                <div class="tech-card">
+                    <img src="Git.png" alt="Git" class="tech-icon">
+                    <h3>Git</h3>
+                    <p>Управление версиями кода, работа с репозиториями, ветвлениями и совместной разработкой на GitHub.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="skills-section" id="skills">
+        <div class="container">
+            <h2 class="section-title">Кондитерские навыки</h2>
+            
+            <div class="skills-grid">
+                <div class="skill-item">
+                    <i class="fas fa-palette"></i>
+                    <h3>Дизайн тортов</h3>
+                    <p>Художественное оформление любой сложности</p>
+                </div>
+                
+                <div class="skill-item">
+                    <i class="fas fa-heart"></i>
+                    <h3>Натуральные ингредиенты</h3>
+                    <p>Использую только качественные продукты</p>
+                </div>
+                
+                <div class="skill-item">
+                    <i class="fas fa-clock"></i>
+                    <h3>Соблюдение сроков</h3>
+                    <p>Всегда вовремя</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="order-section" id="order">
+        <div class="container">
+            <h2 class="section-title">Заказать торт</h2>
+            <div class="simple-form">
+                <input type="text" id="orderName" placeholder="Ваше имя">
+                <input type="tel" id="orderPhone" placeholder="Ваш телефон">
+                <textarea id="orderDetails" placeholder="Опишите ваш заказ"></textarea>
+                <button id="submitOrder" class="submit-btn">
+                    <i class="fas fa-paper-plane"></i> Отправить заявку
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <section class="reviews-section" id="reviews">
+        <div class="container">
+            <h2 class="section-title">Отзывы клиентов</h2>
+            <p class="section-subtitle">Оставьте ваш отзыв, он важен для меня!</p>
+            
+            <!-- Форма обратной связи Getform.io -->
+            <form class="feedback-form" id="feedbackForm" action="https://getform.io/f/azyqnymb" method="POST">
+                <div class="form-row">
+                    <input type="text" name="name" placeholder="Ваше имя" required>
+                    <input type="email" name="email" placeholder="Ваш email" required>
+                </div>
+                
+                <div class="form-row">
+                    <select name="rating">
+                        <option value="">Оцените от 1 до 5</option>
+                        <option value="5">5 - Отлично</option>
+                        <option value="4">4 - Хорошо</option>
+                        <option value="3">3 - Нормально</option>
+                        <option value="2">2 - Плохо</option>
+                        <option value="1">1 - Ужасно</option>
+                    </select>
+                </div>
+                
+                <textarea name="message" placeholder="Ваш отзыв..." rows="4" required></textarea>
+                
+                <button type="submit" class="submit-btn">
+                    <i class="fas fa-star"></i> Отправить отзыв
+                </button>
+                
+                <div class="form-info">
+                    <i class="fas fa-info-circle"></i>
+                    Отзыв будет отправлен через Getform.io
+                </div>
+            </form>
+
+            <div class="jquery-demo-box">
+                <h3><i class="fab fa-js-square"></i> Демо jQuery функций</h3>
+                
+                <div class="demo-buttons">
+                    <button id="fadeGalleryBtn" class="demo-btn">
+                        <i class="fas fa-eye-slash"></i> Скрыть галерею
+                    </button>
+                    
+                    <button id="changeThemeBtn" class="demo-btn">
+                        <i class="fas fa-moon"></i> Темная тема
+                    </button>
+                    
+                    <button id="addTestReviewBtn" class="demo-btn">
+                        <i class="fas fa-plus"></i> Тестовый отзыв
+                    </button>
+                </div>
+                
+                <div class="counter-box">
+                    <p>Отзывов отправлено: <span id="reviewCounter">0</span></p>
+                    <button id="resetCounterBtn" class="small-btn">Сбросить</button>
+                </div>
+                
+                <div class="reviews-list">
+                    <h4>Последние отзывы:</h4>
+                    <ul id="reviewsList">
+                        <!-- Отзывы будут добавляться сюда -->
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <h3>Кондитерская Миланы</h3>
+                    <p><i class="fas fa-phone"></i> +7 (123) 456-78-90</p>
+                    <p><i class="fas fa-envelope"></i> milana@кондитерская.ru</p>
+                </div>
+                <div class="footer-social">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-vk"></i></a>
+                    <a href="#"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+            <p class="copyright">© 2024 Кондитерская Миланы</p>
+        </div>
+    </footer>
+
+    <div id="simpleModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <p id="modalMessage"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
